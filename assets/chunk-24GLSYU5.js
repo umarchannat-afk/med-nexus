@@ -1,0 +1,1 @@
+import{a}from"./chunk-IYBCTJMI.js";import{d as r}from"./chunk-FSRPMVAS.js";var e=r(a()),n=(0,e.createContext)(null),i=n.Provider;function o(){let t=(0,e.useContext)(n);return t||{lectureId:"unknown",title:"",pageCount:0,diagrams:[],keywords:[],openPage:()=>{},translateSection:async()=>{throw new Error("Translation is unavailable.")}}}export{i as a,o as b};
