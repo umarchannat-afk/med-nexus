@@ -1,0 +1,1 @@
+import{J as n,K as r,L as o}from"./chunk-VN5HWVB6.js";function y(i,a,l={}){let s=n(i).map(e=>({id:e.id,title:e.title,subject:e.subject,module:e.module,ready:!!r(e.id,i),pageCount:e.pageCount,year:e.year})),u=s.filter(e=>e.ready),t=u.find(e=>e.id===a)??u[0];return{lectures:s,selected:t??null,study:t?r(t.id,i):null,activities:t&&l.activities?o(t.id,i):[]}}export{y as a};
